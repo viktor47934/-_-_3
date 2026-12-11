@@ -1,0 +1,11 @@
+build/
+.vs/
+.vscode/
+__pycache__/
+*.pyc
+*.exe
+*.dll
+*.obj
+*.pdb
+*.log
+build.log.txt
